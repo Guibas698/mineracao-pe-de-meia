@@ -1,0 +1,13 @@
+# Dados brutos pesados (~1 GB compactado / ~9,6 GB descompactado) ficam fora do Git
+data/raw/*.zip
+data/raw/*.csv
+data/intermediate/agregados_mensais/
+data/intermediate/*.parquet
+
+# Checkpoints e arquivos temporários
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.tmp
+.DS_Store
+Thumbs.db

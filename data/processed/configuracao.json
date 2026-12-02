@@ -1,0 +1,25 @@
+{
+    "periodo": "202501-202512",
+    "unidade_analise": "municipio",
+    "total_instancias": 5562,
+    "features_com_volume": [
+        "log_qtd_pagamentos",
+        "coeficiente_variacao",
+        "proporcao_matricula",
+        "proporcao_conclusao",
+        "proporcao_enem"
+    ],
+    "features_sem_volume": [
+        "coeficiente_variacao",
+        "proporcao_matricula",
+        "proporcao_conclusao",
+        "proporcao_enem"
+    ],
+    "colunas_identificacao": [
+        "uf",
+        "codigo_municipio",
+        "nome_municipio"
+    ],
+    "transformacao_volume": "log1p",
+    "padronizacao": "StandardScaler"
+}

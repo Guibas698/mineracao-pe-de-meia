@@ -1,0 +1,8 @@
+indicador,quantidade,percentual
+repeticoes_no_chunk,36705729,93.07539649635717
+valores_invalidos,0,0.0
+valores_negativos,39305,0.09966641608696337
+valores_zero,0,0.0
+datas_invalidas,0,0.0
+pagamentos_fora_de_2025,0,0.0
+mes_folha_divergente,0,0.0

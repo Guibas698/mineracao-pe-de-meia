@@ -1,0 +1,17 @@
+atributo,assimetria,valores_unicos,valores_ausentes
+qtd_pagamentos,23.669981586708897,4060,0
+valor_total_positivo,24.28511931562937,5005,0
+saldo_liquido,24.344157069528197,5015,0
+valor_medio_pagamento,9.781661046739496,5355,0
+proporcao_registros_negativos,9.494392952138965,3103,0
+razao_valores_negativos,11.089728985195057,3284,0
+media_mensal,24.285119315629377,5005,0
+mediana_mensal,23.306357101777568,3631,0
+desvio_padrao_mensal,29.569655327038788,5561,0
+coeficiente_variacao,0.9523146767317535,5562,0
+concentracao_mensal,0.3848182523039235,5488,0
+meses_com_pagamentos,-11.375309937386175,4,0
+proporcao_matricula,1.2162216154605447,5036,0
+proporcao_frequencia,-7.8015219252964165,5241,0
+proporcao_conclusao,9.576718539029356,5149,0
+proporcao_enem,15.601900231803635,4872,0
