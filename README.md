@@ -16,9 +16,9 @@ Como a pasta `data/processed/` (~4 MB) já está versionada neste repositório, 
 | **01** | `notebooks/01_analise_exploratoria.ipynb` | Eduarda | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Guibas698/mineracao-pe-de-meia/blob/main/notebooks/01_analise_exploratoria.ipynb) |
 | **02** | `notebooks/02_pre_processamento.ipynb` | Eduarda | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Guibas698/mineracao-pe-de-meia/blob/main/notebooks/02_pre_processamento.ipynb) |
 | **03** | `notebooks/03_kmeans.ipynb` | Guilherme | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Guibas698/mineracao-pe-de-meia/blob/main/notebooks/03_kmeans.ipynb) |
-| **04** | `notebooks/04_hdbscan.ipynb` | Nicolas | *(em desenvolvimento)* |
+| **04** | `notebooks/04_hdbscan.ipynb` | Nicolas | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Guibas698/mineracao-pe-de-meia/blob/main/notebooks/04_hdbscan.ipynb) |
 | **05** | `notebooks/05_comparacao.ipynb` | Guilherme | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Guibas698/mineracao-pe-de-meia/blob/main/notebooks/05_comparacao.ipynb) |
-| **06** | `notebooks/06_interpretacao.ipynb` | Nicolas | *(em desenvolvimento)* |
+| **06** | `notebooks/06_interpretacao.ipynb` | Nicolas | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Guibas698/mineracao-pe-de-meia/blob/main/notebooks/06_interpretacao.ipynb) |
 
 > **Dica para salvar resultados de volta no GitHub pelo Colab:** no menu superior do Google Colab, clique em **`Arquivo` → `Salvar uma cópia no GitHub`** após executar todas as células (`Ambiente de execução` → `Executar tudo`) para manter os gráficos e tabelas renderizados no repositório.
 
@@ -45,7 +45,9 @@ mineracao-pe-de-meia/
 │   ├── 01_analise_exploratoria.ipynb
 │   ├── 02_pre_processamento.ipynb
 │   ├── 03_kmeans.ipynb
-│   └── 05_comparacao.ipynb
+│   ├── 04_hdbscan.ipynb
+│   ├── 05_comparacao.ipynb
+│   └── 06_interpretacao.ipynb
 ├── requirements.txt
 └── README.md
 ```
